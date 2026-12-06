@@ -2,3 +2,12 @@
 .vercel
 node_modules
 __pycache__
+
+# 規格の最小セット（My海馬 20_開発/アプリ開発の規格.md）
+.env
+.env.*
+!.env.example
+dist/
+.next/
+build/
+*.log
