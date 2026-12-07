@@ -21,8 +21,8 @@ python blender/build_table.py neon.html . neon   # 台の名前に合わせて n
 - 自動テストと CI は無い。変更はブラウザーで動かして確かめる。
 
 ## 4. PRの作り方
-- Anthropic 公式の `commit-commands` プラグインの `/commit-push-pr`（コミット・push・PR 作成を一度に行う）で作る。使うには `gh` の認証済みと、`git remote origin` の設定が必要。
-- ブランチ名は「種類/短い説明」（`feat/` `fix/` `docs/` `chore/`）。AI が作る `claude/` と `codex/` もそのまま使ってよい。
+- 手順は ①作業ブランチを作る ②変更をコミットする ③`git push -u origin <ブランチ名>` ④GitHub で PR を作る（`gh` を使うなら認証済みが必要。ブラウザで作ってもよい）。どのAIエージェントでも、人でも同じ手順で行う。コミット・push・PR作成を一度に行う道具は、使ってもよいが必須ではない。
+- ブランチ名は「種類/短い説明」（`feat/` `fix/` `docs/` `chore/` のみ）。`claude/` や `codex/` のようなAIツール名の接頭辞は使わない（AIが作るときも同じ）。
 - コミット文は日本語で、先頭に種類を付ける（例：`feat: ○○を追加`、`fix: ○○を直す`）。種類のあとのコロンは半角 `:`。
 
 ## 5. ローカルで確かめてから push する
@@ -40,3 +40,6 @@ python blender/build_table.py neon.html . neon   # 台の名前に合わせて n
 - 作業が一区切りしたら（push した・プルリクエストを作った）、利用者に見える変更や大事な決定を記録して、my-kaiba-ai の main に push する。ユーザーに毎回頼まれなくてよい。
 - 細かい手順は my-kaiba-ai の `AGENTS.md` の「アプリのリポジトリから使うとき」に従う。
 - my-kaiba-ai が手元になければ取り込む。取り込めなければ記録なしで作業し、最後にそう伝える。
+
+## 7. コードを書くとき
+- コードの作業（書く・直す・レビューする・依存関係を選ぶ）では、ponytail スキルを使う（既定は full レベル。「normal mode」と言われたら解除する）。
