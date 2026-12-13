@@ -21,3 +21,7 @@
     python blender/build_table.py neon.html . neon
 
 ビルドは不要。フォルダーをそのまま静的サイトとして配信する。
+
+## 利用について
+
+無断転載・再配布不可。
